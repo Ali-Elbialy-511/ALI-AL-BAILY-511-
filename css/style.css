@@ -1,0 +1,194 @@
+/* ===== الجسم والخلفية ===== */
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background: url('../images/background.jpg.jpeg') no-repeat center center/cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  font-family: "Cairo", sans-serif;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+/* ===== الصلوات ===== */
+.salawat {
+  font-size: 22px;
+  color: #00d9ff;
+  margin-bottom: 10px;
+  text-shadow: 0 0 8px #000;
+  font-weight: bold;
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  0% { text-shadow: 0 0 5px #00d9ff; color: #00d9ff; }
+  100% { text-shadow: 0 0 25px #00d9ff, 0 0 40px #00d9ff; color: #fff; }
+}
+
+/* ===== الاسم ===== */
+.glow-text.name {
+  font-size: 28px;
+  text-shadow:
+    0 0 5px #00d9ff,
+    0 0 10px #00d9ff,
+    0 0 20px #00d9ff,
+    0 0 40px #00d9ff;
+  animation: neon 1.5s infinite alternate;
+  margin-bottom: 10px;
+}
+
+@keyframes neon {
+  0% { text-shadow: 0 0 5px #00d9ff; }
+  100% { text-shadow: 0 0 25px #00d9ff, 0 0 40px #00d9ff, 0 0 50px #00d9ff; }
+}
+
+/* ===== قلب النفيعي 511 ===== */
+.heart-tag {
+  margin-bottom: 15px;
+  font-size: 16px;
+  color: #ff4d6d;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  text-shadow: 0 0 3px #000;
+}
+
+.heart-tag i {
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.3); }
+}
+
+/* ===== كلمة التواصل أعلي التعريف ===== */
+.cta-top {
+  font-size: 22px;
+  color: #00d9ff;
+  font-weight: bold;
+  margin-bottom: 15px;
+  text-shadow: 0 0 8px #000;
+  animation: glow 2s infinite alternate;
+}
+
+/* ===== الحاوية ===== */
+.container {
+  background: rgba(0,0,0,0.5);
+  border-radius: 20px;
+  padding: 25px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+/* ===== الصورة ===== */
+.profile-img {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  border: 3px solid #fff;
+  object-fit: cover;
+  box-shadow: 0 0 15px #fff;
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+/* ===== النصوص fade-in ===== */
+.fade-in { opacity: 0; transform: translateY(20px); animation: fadeUp 1s forwards; }
+.fade-in.delay1 { animation-delay: 0.5s; }
+.fade-in.delay2 { animation-delay: 1s; }
+.fade-in.delay3 { animation-delay: 1.5s; }
+.fade-in.delay4 { animation-delay: 2s; }
+.fade-in.delay5 { animation-delay: 2.5s; }
+
+@keyframes fadeUp {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== أيقونات التواصل ===== */
+.social { display: flex; justify-content: center; gap: 25px; flex-wrap: wrap; margin-top: 15px; }
+.social-item { display: flex; flex-direction: column; align-items: center; gap: 5px; }
+.social-item i { font-size: 40px; color: #fff; transition: all 0.3s ease; }
+.social-item i:hover { color: #00d9ff; transform: scale(1.4); text-shadow: 0 0 15px #000; }
+.social-item span { font-size: 14px; color: #fff; text-shadow: 0 0 5px #000; }
+
+/* ===== أيقونة الهاتف مع رقم 📱 ===== */
+.social-item span.phone-number { font-size: 14px; color: #00d9ff; text-shadow: 0 0 5px #000; margin-left: 5px; }
+
+/* ===== موبايل ===== */
+@media (max-width: 768px) {
+  .profile-img { width: 130px; height: 130px; }
+  .glow-text.name { font-size: 24px; }
+  .info p { font-size: 16px; }
+  .social-item i { font-size: 32px; }
+  .social-item span { font-size: 12px; }
+  .cta-top { font-size: 20px; }
+  .salawat { font-size: 18px; }
+}/* ===== صندوق التعريف ===== */
+.container {
+  background: rgba(0,0,0,0.5); /* خلفية شفافة قليلاً */
+  border-radius: 20px;
+  padding: 30px 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  border: 2px solid rgba(255,255,255,0.3); /* بوردر خفيف */
+  box-shadow: 0 0 20px rgba(0,0,0,0.5); /* يعطي عمق */
+}
+
+/* ===== صندوق الأيقونات ===== */
+.social {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+
+.social-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  border: 1px solid rgba(255,255,255,0.3); /* بوردر خفيف حول كل أيقونة */
+  padding: 10px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.social-item:hover {
+  border-color: #00d9ff;
+  box-shadow: 0 0 12px rgba(0,217,255,0.5);
+}
+
+.social-item i {
+  font-size: 40px;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.social-item i:hover {
+  color: #00d9ff;
+  transform: scale(1.4);
+  text-shadow: 0 0 15px #000;
+}
+
+.social-item span {
+  font-size: 14px;
+  color: #fff;
+  text-shadow: 0 0 5px #000;
+}
